@@ -37,8 +37,8 @@ This project is beginner-friendly and focuses on form design and styling.
 /login-form  
 │── index.html  
 │── style.css  
-│── background.png  
-│── loginform.png  
+│── background.jpg  
+│── loginform.jpeg 
 │── README.md
 
 
